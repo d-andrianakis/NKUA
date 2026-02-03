@@ -1,0 +1,9 @@
+/.claude
+/.venv
+/build
+/build.bat
+/build_exe.bat
+/dist
+/nul
+/plan.md
+/venv
